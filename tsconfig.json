@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "target": "ESNext","lib": ["DOM","DOM.Iterable","ESNext"],
+    "types":["vite/client"],"skipLibCheck":true,
+    "module":"ESNext","moduleResolution":"Node","jsx":"react-jsx"
+  },
+  "include": ["src"]
+}

@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Basic dark-mode overrides for utilities used heavily in the UI */
+:root { color-scheme: light; }
+html.dark { color-scheme: dark; }
+
+html.dark body {
+  background-color: #0b1220;
+  color: #e6eef8;
+}
+
+html.dark .bg-white { background-color: #071127 !important; color: #e6eef8 !important; }
+html.dark .text-gray-800 { color: #e6eef8 !important; }
+html.dark .text-gray-600 { color: #9ca3af !important; }
+html.dark .bg-gray-50 { background-color: #071127 !important; }
+html.dark .border-gray-200 { border-color:#1f2937 !important; }
+html.dark .bg-indigo-50 { background-color: rgba(99,102,241,0.08) !important; }
+html.dark .bg-green-50 { background-color: rgba(16,185,129,0.06) !important; }
+html.dark .bg-gray-100 { background-color: #071127 !important; }
+html.dark .bg-gray-300 { background-color: #111827 !important; }
+html.dark .bg-gray-200 { background-color: #0b1220 !important; }
+html.dark .text-gray-500 { color: #94a3b8 !important; }
+
+/* Smooth transition when toggling theme */
+html, body {
+  transition: background-color 200ms ease, color 200ms ease;
+}
